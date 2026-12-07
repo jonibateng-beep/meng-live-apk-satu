@@ -1,0 +1,16 @@
+CARA MENGUBAH PROYEK INI MENJADI FILE .APK
+========================================
+
+Opsi 1 (Tanpa Install Android Studio — Pakai GitHub):
+1. Ekstrak MengLive_APK_Project.zip dan unggah seluruh isinya ke repository GitHub baru.
+2. Buka tab "Actions" di repository GitHub Anda -> pilih workflow "Build MengLive APK" -> klik "Run workflow".
+3. Setelah selesai (~2 menit), unduh file APK dari bagian "Artifacts" (MengLive-Debug-APK).
+
+Opsi 2 (Di PC dengan Android Studio):
+1. Ekstrak MengLive_APK_Project.zip.
+2. Buka Android Studio -> File -> Open -> pilih folder hasil ekstrak.
+3. Tunggu Gradle sync selesai, lalu klik Build -> Build Bundle(s) / APK(s) -> Build APK(s).
+
+Opsi 3 (Saat Pertama Kali Dibuka di HP):
+1. Setujui seluruh dialog izin (Mikrofon, Kamera, Kalender, Bluetooth, Lokasi, Telepon/SMS).
+2. Aktifkan izin "Tampilkan di atas aplikasi lain" (Overlay) dan akses "Jangan Ganggu" (DND) saat diarahkan ke Pengaturan HP agar Meng selalu mengambang dan bisa mengontrol HP.
